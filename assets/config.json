@@ -1,0 +1,10 @@
+
+{
+  "thresholds": {
+    "blinkEAR": 0.21,
+    "browRaise": 0.20,
+    "mouthOpen": 0.38
+  },
+  "smoothing": 0.35,
+  "minEventFrames": 2
+}
